@@ -3,7 +3,7 @@
 **Perpetual Source Snapshot & AI-Cultivation Agreement**
 
 > **Plain-Language Preamble (Non-Binding Summary):**
-> This license lets you buy a clean, human-engineered snapshot of software ("The Seed") so that you—and your AI coding tools—can study, mutate, refactor, and grow it into your own internal tools or commercial products. You pay once, keep 100% of what you grow, and owe the Licensor zero royalties. You just cannot resell, leak, open-source, or clone the seed packet itself, or feed it into model training. The binding legal terms below control in the event of any discrepancy.
+> This license lets you buy a clean, human-engineered snapshot of software ("The Seed") so that you—and your AI coding tools—can study, mutate, refactor, and grow it into your own internal tools or commercial products. You pay once, keep 100% of what you grow, and owe the Licensor zero royalties. You just cannot resell, leak, open-source, or clone the seed packet itself, run an unlicensed client-delivery agency off it, or feed it into model training. The binding legal terms below control in the event of any discrepancy.
 
 ---
 
@@ -23,7 +23,7 @@
 
 **1.7 "Derived Work"** means any software application, hosted service, library, or product resulting from Cultivation that achieves **Substantial Transformation** beyond The Seed.
 
-**1.8 "Substantial Transformation"** means meaningful functional, architectural, or domain-level evolution resulting in a product that serves a distinct purpose and does not act as a direct market substitute or drop-in replacement for The Seed. Retaining unmodified underlying utilities, engines, or core modules from The Seed does not defeat Substantial Transformation if the resulting product as a whole is functionally distinct. Conversely, superficial alterations—including rebranding, UI/styling reskins, identifier renaming, file reorganization, or automated AI paraphrasing, refactoring, or cross-language transpilation that preserve the core functionality and market purpose of The Seed—do not constitute Substantial Transformation regardless of the percentage of lines modified.
+**1.8 "Substantial Transformation"** means meaningful functional, architectural, or domain-level evolution that introduces substantial independent primary capabilities beyond The Seed, resulting in a distinct product that does not act as a direct market substitute or drop-in replacement for The Seed. Retaining unmodified underlying utilities, infrastructure, or core modules from The Seed does not defeat Substantial Transformation if those components serve as supporting foundations within a product whose primary capabilities and market function are genuinely distinct. Conversely, superficial alterations—including rebranding, UI/styling reskins, re-targeting The Seed to a different industry vertical or audience without substantial new primary functionality, identifier renaming, file reorganization, or automated AI paraphrasing, refactoring, or cross-language transpilation that preserve the core functionality of The Seed—do not constitute Substantial Transformation regardless of the percentage of code modified.
 
 **1.9 "Authorized AI System"** means any local, self-hosted, or commercial cloud large language model (LLM), code-generation service, or autonomous coding agent operated under settings or commercial terms that prohibit the provider from using Licensee’s inputs or outputs to train, fine-tune, or improve any AI or machine learning model (whether public, shared, or proprietary). Transient memory processing and temporary automated abuse or safety monitoring logs standard to zero-training commercial APIs do not disqualify an otherwise compliant system.
 
@@ -36,7 +36,7 @@
 1. **Access & Store:** Download, copy, compile, execute, and privately host The Seed across Licensee’s private development and build environments;
 2. **Cultivate:** Modify, rewrite, expand, and perform Cultivation upon The Seed using human developers and Authorized AI Systems;
 3. **Internal Use:** Deploy and operate The Seed or any modified version thereof strictly for Licensee’s own internal business operations without needing to achieve Substantial Transformation; and
-4. **Harvest & Commercialize:** Compile, deploy, operate as a service (SaaS), distribute in executable/object form, and commercially monetize Derived Works for Licensee’s own account (within any Permitted Scope specified in the Order Record) without obligation to pay royalties, revenue shares, or per-seat reporting fees to Licensor.
+4. **Harvest & Commercialize:** Compile, deploy, operate as a service (SaaS), distribute in executable/object form, and commercially monetize Derived Works offered under Licensee’s own brand and for Licensee’s own commercial account (within any Permitted Scope specified in the Order Record) without obligation to pay royalties, revenue shares, or per-seat reporting fees to Licensor.
 
 **2.2 Limited Patent License.** Subject to the same conditions, Licensor grants Licensee a worldwide, perpetual, non-exclusive, royalty-free license under any patent claims owned or licensable by Licensor that are necessarily infringed by The Seed strictly as delivered on the Effective Date, solely to the extent necessary to exercise the rights in Section 2.1. This patent license does not extend to any patent claims infringed solely as a result of modifications, combinations, or Cultivation performed after delivery.
 
@@ -72,9 +72,9 @@ Licensee shall not, directly or indirectly:
 
 **5.2 Publish or Open-Source The Seed.** Upload The Seed, recognizable un-transformed core modules of The Seed, or any Seed Artifacts to public repositories, paste services, or forums, or release any such portions under an open-source or source-available license.
 
-**5.3 Create Competing Starter Kits or Clones.** Package, market, or distribute The Seed—or any trivially modified, re-skinned, or AI-paraphrased derivative lacking Substantial Transformation—as a competing template, boilerplate, starter kit, "AI seed," or direct market substitute for Licensor’s product.
+**5.3 Create Competing Starter Kits or Clones.** Package, market, or distribute The Seed—or any trivially modified, re-skinned, vertically re-labeled, or AI-paraphrased derivative lacking Substantial Transformation—as a competing template, boilerplate, starter kit, "AI seed," or direct market substitute for Licensor’s product.
 
-**5.4 Entity Scope & Anti-Agency Pass-Through.** Share raw access to The Seed or Seed Artifacts with parent companies, sister affiliates, separate subsidiaries, clients, or outside organizations not covered under Licensee’s single-entity scope. Unless an Agency or Multi-Client scope is expressly granted in the Order Record, Licensee may not act as a development agency or consultancy using The Seed to deliver source code or un-transformed client-specific clones to third-party clients; each distinct legal entity seeking to own or cultivate The Seed must obtain its own Seed License.
+**5.4 Entity Scope & Anti-Agency Pass-Through.** Share raw access to The Seed or Seed Artifacts with parent companies, sister affiliates, separate subsidiaries, clients, or outside organizations not covered under Licensee’s single-entity scope. Unless an Agency or Multi-Client scope is expressly granted in the Order Record, Licensee may not act as a development agency, consultancy, or software studio using The Seed to build, customize, deploy, or deliver software—whether in source, compiled, executable, or dedicated hosted form—on a work-for-hire, client-commissioned, or white-label basis for third-party clients; each distinct legal entity seeking to own or commission a product built from The Seed must obtain its own Seed License. For clarity, offering Licensee’s own branded Derived Work as a standard off-the-shelf executable product or multi-tenant SaaS to Licensee’s end-customers is permitted under Section 2.1.4.
 
 **5.5 Misuse Licensor Branding.** Retain Licensor’s trademarks, product names, logos, or brand identifiers in any externally distributed Derived Work, or imply that Licensor endorses, sponsors, or warrants Licensee’s Derived Work.
 
@@ -94,13 +94,13 @@ Licensee shall not, directly or indirectly:
 
 **7.1 One-Time Fee.** In consideration of the rights granted herein, Licensee shall pay the one-time License Fee stated in the Order Record.
 
-**7.2 Activation and Finality.** The license grant in Section 2 becomes effective only upon Licensor’s receipt of full, cleared, non-reversed payment. Because source code cannot be returned once disclosed, all License Fees are **final and non-refundable** upon delivery of or access to The Seed, except in the event of a material breach of Licensor’s warranty in Section 8.1.
+**7.2 Activation and Finality.** The license grant in Section 2 becomes effective only upon Licensor’s receipt of full, cleared, non-reversed payment. Because source code cannot be returned once disclosed, all License Fees are **final and non-refundable** upon delivery of or access to The Seed, except as provided in Section 8.1.
 
 ---
 
 ### 8. Limited Title Warranty, Disclaimers & Cultivation Risk
 
-**8.1 Limited Warranty of Title & Authority.** Licensor represents and warrants that, as of the Effective Date: (a) Licensor owns The Seed or otherwise holds sufficient rights and authority to grant the license set forth in this Agreement; and (b) to Licensor’s actual knowledge, the human-authored portions of The Seed as delivered do not knowingly infringe the copyrights or misappropriate the trade secrets of any third party.
+**8.1 Limited Warranty of Title & Authority.** Licensor represents and warrants that, as of the Effective Date: (a) Licensor owns The Seed or otherwise holds sufficient rights and authority to grant the license set forth in this Agreement; and (b) to Licensor’s actual knowledge, the human-authored portions of The Seed as delivered do not knowingly infringe the copyrights or misappropriate the trade secrets of any third party. Any claim for breach of this Section 8.1 must be asserted in writing within **twelve (12) months** after the Effective Date. Except in cases of Licensor’s fraud or willful misrepresentation, Licensee’s sole and exclusive remedy for a breach of this Section 8.1 is termination of this Agreement and a full refund of the License Fee paid under the Order Record, conditioned upon Licensee’s destruction of all copies of The Seed and Seed Artifacts.
 
 **8.2 "AS-IS" Disclaimer.** EXCEPT AS EXPRESSLY PROVIDED IN SECTION 8.1, THE SEED IS PROVIDED STRICTLY "AS IS" AND "AS AVAILABLE," WITHOUT WARRANTY OF ANY KIND, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING WITHOUT LIMITATION ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, SECURITY, OR NON-INFRINGEMENT OF THIRD-PARTY PATENTS.
 
@@ -124,11 +124,15 @@ Licensee shall defend, indemnify, and hold harmless Licensor from and against an
 
 ### 11. Term, Termination, Compliance & Assignment
 
-**11.1 Perpetual Term & Breach.** This Agreement is perpetual unless terminated for material breach. If Licensee commits a remediable breach, Licensor will provide written notice describing the breach and a thirty (30) day cure period. Licensor may terminate this Agreement immediately upon written notice without cure period in the event of willful public redistribution or resale of The Seed or Seed Artifacts, willful exposure of The Seed to prohibited model training, or payment reversal/chargeback. Upon termination, all rights under Section 2 cease immediately, and Licensee must permanently destroy all copies of The Seed and all Seed Artifacts in its possession or control and certify such destruction in writing upon request.
+**11.1 Perpetual Term, Breach & Effect on Derived Works.** This Agreement is perpetual unless terminated for material breach. If Licensee commits a remediable breach, Licensor will provide written notice describing the breach and a thirty (30) day cure period. Licensor may terminate this Agreement immediately upon written notice without cure period in the event of willful public redistribution or resale of The Seed or Seed Artifacts, willful exposure of The Seed to prohibited model training, or payment reversal/chargeback. Upon termination:
 
-**11.2 Compliance Certification.** Upon reasonable, good-faith grounds to suspect a material breach of Section 3 or Section 5, Licensor may request once per twelve-month period that Licensee provide a written certification signed by Licensee (or an authorized officer of Licensee) confirming compliance with this Agreement within thirty (30) days.
+1. All rights granted under Section 2 cease immediately;
+2. Licensee must cease all Cultivation, permanently destroy all copies of The Seed and all Seed Artifacts in its possession or control, and certify such destruction in writing upon request; and
+3. Licensee must cease all further distribution, deployment, and commercial operation of any Derived Work to the extent it incorporates or relies upon protectable portions of The Seed, unless and until all such portions have been permanently removed. Valid end-user licenses to compiled copies of a Derived Work lawfully distributed to third parties prior to the effective date of termination shall not be retroactively revoked.
 
-**11.3 Merger & Acquisition Transfer.** Licensee may assign this Agreement in its entirety, without prior consent, to a successor entity in connection with a bona fide merger, acquisition, corporate reorganization, or sale of substantially all assets related to Licensee’s Derived Work, provided the assignee assumes all obligations hereunder in writing and Licensee permanently deletes and retains no separate copy of The Seed or any Seed Artifacts. Any other attempted transfer or assignment is void.
+**11.2 Compliance Certification.** Upon reasonable, good-faith grounds to suspect a material breach of Section 3 or Section 5, Licensor may request once per twelve-month period that Licensee provide a written certification signed by Licensee (or an authorized officer of Licensee) confirming compliance with this Agreement within thirty (30) days. Failure to deliver such certification within the thirty (30) day window constitutes a remediable material breach under Section 11.1. Additional verification or audit procedures, if any, apply only where expressly specified in the Order Record.
+
+**11.3 Merger & Acquisition Transfer (Ring-Fenced).** Licensee may assign this Agreement in its entirety, without prior consent, to a successor entity in connection with a bona fide merger, acquisition, corporate reorganization, or sale of substantially all assets related to Licensee’s Derived Work, provided that: (a) the assignee assumes all obligations hereunder in writing; (b) Licensee permanently deletes and retains no separate copy of The Seed or any Seed Artifacts; and (c) the assigned rights remain ring-fenced to the specific business unit, product line, or operations acquired from Licensee and do not expand to unrelated divisions, parent entities, affiliates, or pre-existing unrelated product lines of the acquirer without a separate license. Any other attempted transfer or assignment is void.
 
 **11.4 Survival.** Sections 1, 4.2, 5, 6, 8, 9, 10, 11, and 12 shall survive any termination of this Agreement.
 
@@ -154,7 +158,7 @@ Licensee shall defend, indemnify, and hold harmless Licensor from and against an
 | **Licensee** | `[Full Legal Name of Individual or Organization]` |
 | **Software Name** | `[Project Name]` |
 | **Seed Snapshot** | Version `[vX.Y.Z]` / Commit `[Full Git SHA]` |
-| **Permitted Scope** | `[Default: Single Entity / Own-Account Products — or specify Single Product / Agency]` |
+| **Permitted Scope** | `[Default: Single Entity / Own-Brand Commercial Products — or specify Single Product / Agency]` |
 | **Delivery Format** | `[Encrypted Archive / Private Git Access / Release Tarball]` |
 | **Effective Date** | `[YYYY-MM-DD]` |
 | **One-Time License Fee** | `[Amount & Currency / Payment Method]` |
