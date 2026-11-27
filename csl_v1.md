@@ -66,7 +66,7 @@
 
 **4.2 Third-Party Components.** The Seed may reference, link to, or bundle third-party open-source libraries or assets governed by their own separate licenses. Nothing in this Agreement alters Licensee’s rights or obligations with respect to those third-party components, and Licensee is solely responsible for complying with their respective license terms.
 
-**4.3 No Maintenance or Support.** Licensor provides no technical support, onboarding, consulting, or maintenance under this Agreement. Once The Seed is delivered, Cultivation, upkeep, security, and operational fitness are solely Licensee’s responsibility.
+**4.3 No Maintenance or Support.** Licensor provides no technical support, onboarding, consulting, or maintenance under this Agreement. Once The Seed is delivered, Cultivation, debugging, bug fixes, upkeep, security, and operational fitness are solely Licensee’s responsibility.
 
 ---
 
