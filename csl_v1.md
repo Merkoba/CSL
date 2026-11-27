@@ -3,7 +3,7 @@
 **Perpetual Source Snapshot & AI-Cultivation Agreement**
 
 > **Plain-Language Preamble (Non-Binding Summary):**
-> This license lets you buy a clean, human-engineered snapshot of software ("The Seed") so that you—and your AI coding tools—can study, mutate, refactor, and grow it into your own internal tools or commercial products. You pay once, keep 100% of what you grow, and owe the Licensor zero royalties. You just cannot resell, leak, open-source, or clone the seed packet itself, run an unlicensed client-delivery agency off it, or feed it into model training. The binding legal terms below control in the event of any discrepancy.
+>This agreement grants you a perpetual commercial license to a fixed, human-engineered software snapshot ("The Seed"), enabling you—and your AI development tools—to study, refactor, extend, and cultivate it into your own internal tools or commercial products. You pay a one-time fee, retain full rights to the products you build, and owe the Licensor no royalties. The Seed is delivered strictly as-is, with no future updates, bug fixes, or technical support; all debugging, maintenance, and modifications are solely your responsibility. You may not resell, redistribute, publish, open-source, or clone The Seed itself, use it for client-delivery services without an Agency scope, or expose it to AI model training. In the event of any discrepancy, the binding legal terms below control.
 
 ---
 
